@@ -1,0 +1,74 @@
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: box-shadow 0.15s;
+}
+
+.card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.urgent {
+  border-left: 3px solid #f59e0b;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.icon {
+  font-size: 1.2rem;
+  opacity: 0.7;
+}
+
+.value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.change {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 99px;
+}
+
+.positive {
+  background: #f0fdf4;
+  color: #16a34a;
+}
+
+.negative {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.sub {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
